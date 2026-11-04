@@ -21,7 +21,7 @@ private:
 	//
 
 	//
-	// Part B-3.1: Add a method declaration for EraseZombies
+	// Part B-3.1: Add a method declaration for KillZombies
 	//
 
 };

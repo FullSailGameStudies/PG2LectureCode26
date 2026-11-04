@@ -13,7 +13,7 @@
 //
 
 //
-// Part B-3.1: Add a method definition for EraseZombies
+// Part B-3.1: Add a method definition for KillZombies
 //
 
 

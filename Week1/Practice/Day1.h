@@ -4,13 +4,11 @@
 class Day1
 {
 public:
-	static void PartA_1_1();
-	static void PartA_1_2();
-	static void PartA_1_3();
 	static void PartA_2();
+	static void PartA_4();
 
 	//
-	// Part A-2.1: create the DECLARATION for CreateTargets_PartA_2
+	// Part A-4.1: create the DECLARATION for CreateTargets
 	//
 };
 

@@ -16,10 +16,11 @@ int main(int argc, char* args[])
 
 	int menuSelection = 0;
 	std::vector<std::string> menuOptions{
-		"1. Part A-1: Read CSV file",
-		"2. Part A-2: Write CSV file",
-		"3. Part B: Serialize/Deserialize objects",
-		"4. Exit" };
+		"1. List Files",
+		"2. Write CSV file",
+		"3. Read CSV file",
+		"4. Serialize/Deserialize objects",
+		"5. Exit" };
 
 	do
 	{
@@ -31,7 +32,9 @@ int main(int argc, char* args[])
 		{
 		case 1:
 		{
-			Day10::PartA_1();
+			//
+			// Using the std::filesystem functions, list all of the CPP files in the current directory.
+			//
 			break;
 		}
 		case 2:
@@ -40,6 +43,11 @@ int main(int argc, char* args[])
 			break;
 		}
 		case 3:
+		{
+			Day10::PartA_2();
+			break;
+		}
+		case 4:
 		{
 			Day11::PartB();
 			break;

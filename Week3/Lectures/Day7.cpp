@@ -72,7 +72,7 @@ void Day7::PartA_1()
 		GameTextures::Initialize(engine.Renderer());
 
 		std::vector<std::string> menuOptions{
-			"1. Create a Card", "2. Create a Deck", 
+			"1. Create a Card",
 			"0. Exit" };
 		ShowMenu("Day 7", menuOptions);
 
@@ -101,7 +101,7 @@ void Day7::PartA_1()
 						engine.ClearScreen(50, 150, 50, 255);
 
 						//
-						// TODO: Part A-1.2 Create a Card object
+						// TODO: Part A-1.5 Create a Card object
 						//
 
 
@@ -110,34 +110,12 @@ void Day7::PartA_1()
 						int y = 5;
 
 						//
-						// TODO: Part A-1.3  call GameTextures::RenderImage with the Card object
+						// TODO: Part A-1.6 call GameTextures::RenderImage with the Card object
 						//
 
-
-						//Update screen
-						engine.Present();
-						break;
-					}
-					case SDLK_KP_2:
-					case SDLK_2:
-					{
-						float scale = 1.0F;
-						engine.ClearScreen(50, 150, 50, 255);
-
 						//
-						// TODO: Part A-2.2 Create a Deck object
+						// TODO: Part A-1.7 call the methods
 						//
-
-
-						pos cardSize = GameTextures::CardSize(scale);
-						int x = 5;
-						int y = 5;
-
-						//
-						// TODO: Part A-2.3  call GameTextures::RenderImage on each of the Card objects in the deck
-						//
-						int cardCount = 0;
-
 
 						//Update screen
 						engine.Present();

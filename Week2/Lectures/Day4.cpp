@@ -17,6 +17,23 @@ const int SCREEN_WIDTH = 480;
 const int SCREEN_HEIGHT = 480;
 void Pyramid(SDL_Renderer* renderer, int size, int x, int y)
 {
+	//exit condition: when the rectangle hits the boundary of the window
+	if (x < 0 or y < 0 or (x + size) > SCREEN_WIDTH or (y + size) > SCREEN_HEIGHT)
+		return;
+
+	//the going-out loop
+	SDL_Rect rect{ x,y,size,size };
+	SDL_SetRenderDrawColor(renderer, rand() % 255, rand() % 255, rand() % 255, 255);
+	SDL_RenderDrawRect(renderer, &rect);
+	SDL_RenderPresent(renderer);
+
+	//std::this_thread::sleep_for(std::chrono::milliseconds(10));
+	Pyramid(renderer, size + 2, x - 1, y - 1);//the recursive case
+
+	//the coming back loop (unwinding the stack)
+	SDL_SetRenderDrawColor(renderer, 0, 0, 0, 255);
+	SDL_RenderDrawRect(renderer, &rect);
+	SDL_RenderPresent(renderer);
 }
 void Day4::RecursionExample()
 {

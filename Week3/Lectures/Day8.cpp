@@ -18,18 +18,6 @@ void Day8::PartB_1()
 	}
 	std::cout << "\n";
 
-
-	//
-	// TODO: Part B-1.1 Create a BlackjackCard class
-	//
-	 
-	
-	//
-	// TODO: Part B-2.1 Create a BlackjackDeck class
-	//
-
-
-
 	PG2Graphics engine(SCREEN_WIDTH, SCREEN_HEIGHT);
 	if (!engine.Init("Part B-1"))
 	{
@@ -40,8 +28,9 @@ void Day8::PartB_1()
 		GameTextures::Initialize(engine.Renderer());
 
 		std::vector<std::string> menuOptions{
-			"1. Create a BlackjackCard",
-			"2. Create a BlackjackDeck",
+			"1. Create a Stack BlackjackCard",
+			"2. Create a Heap BlackjackCard",
+			"3. Upcasting Blackjack Card pointers",
 			"0. Exit" };
 		ShowMenu("Day 8", menuOptions);
 
@@ -70,7 +59,7 @@ void Day8::PartB_1()
 						engine.ClearScreen(50, 150, 50, 255);
 
 						//
-						// TODO: Part B-1.2 Create a BlackjackCard object
+						// TODO: Part B-1.2 Create a BlackjackCard object on the stack
 						//
 
 						pos cardSize = GameTextures::CardSize(scale);
@@ -82,14 +71,11 @@ void Day8::PartB_1()
 						//
 
 
-
 						//
 						// TODO: Part B-1.4 
 						// call the Print method
 						// call the Value method and print the value
 						//
-
-
 
 						//Update screen
 						engine.Present();
@@ -102,7 +88,7 @@ void Day8::PartB_1()
 						engine.ClearScreen(50, 150, 50, 255);
 
 						//
-						// TODO: Part B-2.2 Create a BlackjackDeck object
+						// TODO: Part B-2.1 Create a BlackjackCard object on the HEAP
 						//
 
 						pos cardSize = GameTextures::CardSize(scale);
@@ -110,9 +96,41 @@ void Day8::PartB_1()
 						int y = 5;
 
 						//
-						// TODO: Part B-2.3 call GameTextures::RenderImage on each of the Card objects in the deck
+						// TODO: Part B-2.2  call GameTextures::RenderImage with the BlackjackCard Heap object
 						//
-						int cardCount = 0;
+
+						//
+						// TODO: Part B-2.3 
+						// call the Print method
+						// call the Value method and print the value
+						//
+
+						//Update screen
+						engine.Present();
+						break;
+					}
+					case SDLK_KP_3:
+					case SDLK_3:
+					{
+						float scale = 1.0F;
+						engine.ClearScreen(50, 150, 50, 255);
+
+						//
+						// TODO: Part B-3.1 create a vector to store pointers to Card objects
+						//
+
+						pos cardSize = GameTextures::CardSize(scale);
+						int x = 5;
+						int y = 5;
+
+						//
+						// TODO: Part B-3.2 call the Value function
+						//
+
+
+						//
+						// TODO: Part B-3.4  delete the objects
+						//
 
 						//Update screen
 						engine.Present();

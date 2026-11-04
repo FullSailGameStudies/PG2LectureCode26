@@ -137,7 +137,6 @@
     <ClCompile Include="Car.cpp" />
     <ClCompile Include="Day7.cpp" />
     <ClCompile Include="Day8.cpp" />
-    <ClCompile Include="Day9.cpp" />
     <ClCompile Include="DayCode.cpp" />
     <ClCompile Include="GameTextures.cpp" />
     <ClCompile Include="Lectures.cpp" />
@@ -151,7 +150,6 @@
     <ClInclude Include="Car.h" />
     <ClInclude Include="Day7.h" />
     <ClInclude Include="Day8.h" />
-    <ClInclude Include="Day9.h" />
     <ClInclude Include="DayCode.h" />
     <ClInclude Include="final.h" />
     <ClInclude Include="friends.h" />

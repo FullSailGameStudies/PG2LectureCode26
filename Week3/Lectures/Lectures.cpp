@@ -2,7 +2,6 @@
 #include "Console.h"
 #include "Day7.h"
 #include "Day8.h"
-#include "Day9.h"
 #include "Input.h"
 
 
@@ -42,7 +41,7 @@ int main(int argc, char* args[])
 		}
 		case 3:
 		{
-			Day9::PartC_1();
+			Day8::PartB_1();
 			break;
 		}
 

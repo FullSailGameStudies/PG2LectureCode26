@@ -60,10 +60,10 @@
        - It should then get the last card in the vector of cards.
        - it should remove the last card in the vector of cards.
        - it should return the card.
-     - a Shuffle method
-       - In the definition...
-         - it should check if the vector of cards is empty. If so, call the MakeCards method.
-         - it should then randomly re-order the cards in the vector.
+   - a Shuffle method
+     - In the definition...
+       - it should check if the vector of cards is empty. If so, call the MakeCards method.
+       - it should then randomly re-order the cards in the vector.
 
 
 ### 🧩 Part A-2.2 Create a Deck object
