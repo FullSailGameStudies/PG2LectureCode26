@@ -77,6 +77,7 @@ int main(int argc, char* args[])
 			//
 			// part B-1: Pass by reference
 			//
+			day2.PartB(1);
 			break;
 		}
 		case 6:
@@ -84,6 +85,7 @@ int main(int argc, char* args[])
 			//
 			// part B-2: const
 			//
+			day2.PartB(2);
 			break;
 		}
 		case 7:
@@ -91,6 +93,7 @@ int main(int argc, char* args[])
 			//
 			// part B-3: Erasing in a loop
 			//
+			day2.PartB(3);
 			break;
 		}
 		case 8:
@@ -98,6 +101,7 @@ int main(int argc, char* args[])
 			//
 			// part C-1: Default Parameters
 			//
+			Day3::PartC_1();
 			break;
 		}
 		case 9:
@@ -105,6 +109,7 @@ int main(int argc, char* args[])
 			//
 			// part C-2: Copying Vectors
 			//
+			Day3::PartC_2();
 			break;
 		}
 		case 10:
